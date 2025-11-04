@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ijtihad - Jasa Sosial Media Terpercaya</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+        }
+        
+        .logo h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .logo p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .panel {
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .panel-header {
+            background: linear-gradient(to right, #4a00e0, #8e2de2);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .panel-body {
+            padding: 25px;
+        }
+        
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(to right, #4a00e0, #8e2de2);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 10px 0;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn-success {
+            background: linear-gradient(to right, #00b09b, #96c93d);
+        }
+        
+        .btn-dana {
+            background: linear-gradient(to right, #008fe5, #00a9ff);
+        }
+        
+        .btn-whatsapp {
+            background: linear-gradient(to right, #25D366, #128C7E);
+        }
+        
+        .service-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .service-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            border-left: 4px solid #667eea;
+            transition: all 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .service-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        
+        .service-price {
+            color: #4a00e0;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .info-box {
+            background: #e3f9ff;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            text-align: center;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .step-container {
+            margin: 20px 0;
+        }
+        
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .step-number {
+            background: #4a00e0;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        
+        .payment-methods {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .payment-method {
+            text-align: center;
+            padding: 10px;
+        }
+        
+        .payment-icon {
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+        
+        .dana { color: #008fe5; }
+        .ovo { color: #4c3cae; }
+        .gopay { color: #00aed6; }
+        
+        .contact-info {
+            text-align: center;
+            margin: 15px 0;
+        }
+        
+        .contact-info h3 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .contact-info p {
+            color: #666;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        
+        /* QR Code Styles */
+        .qr-section {
+            text-align: center;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border: 2px dashed #008fe5;
+        }
+        
+        .qr-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .qr-code {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto;
+            border: 3px solid #008fe5;
+            border-radius: 10px;
+            padding: 10px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .qr-code img {
+            width: 100%;
+            height: 100%;
+            border-radius: 5px;
+        }
+        
+        .qr-instruction {
+            margin-top: 15px;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .qr-note {
+            background: #fff3cd;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 4px solid #ffc107;
+        }
+        
+        /* Profile Info */
+        .profile-info {
+            margin-top: 15px;
+            text-align: center;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .profile-name {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .profile-number {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <div class="logo">
+            <h1><i class="fas fa-rocket"></i> Ijtihad</h1>
+            <p>Jasa Sosial Media Terpercaya & Profesional</p>
+        </div>
+        
+        <!-- PANEL LAYANAN -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2><i class="fas fa-fire"></i> Layanan Terpopuler</h2>
+            </div>
+            <div class="panel-body">
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-name">Instagram Followers</div>
+                        <div class="service-price">Rp 10.000</div>
+                        <small>per 100 followers</small>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-name">Instagram Likes</div>
+                        <div class="service-price">Rp 5.000</div>
+                        <small>per 100 likes</small>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-name">TikTok Followers</div>
+                        <div class="service-price">Rp 15.000</div>
+                        <small>per 100 followers</small>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-name">YouTube Views</div>
+                        <div class="service-price">Rp 20.000</div>
+                        <small>per 1K views</small>
+                    </div>
+                </div>
+                
+                <a href="https://wa.me/6281539340186?text=Halo%20Ijtihad%2C%20saya%20mau%20order%20layanan%20sosmed" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                </a>
+            </div>
+        </div>
+        
+        <!-- PANEL CARA ORDER -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2><i class="fas fa-shopping-cart"></i> Cara Order</h2>
+            </div>
+            <div class="panel-body">
+                <div class="step-container">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div>Kirim username/link post media sosial</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div>Transfer via Dana/OVO/GoPay</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div>Proses cepat dalam 1-2 jam</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div>Laporan progress dikirim via WhatsApp</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- PANEL PEMBAYARAN DENGAN QR CODE -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2><i class="fas fa-wallet"></i> Pembayaran</h2>
+            </div>
+            <div class="panel-body">
+                <div style="text-align: center; margin-bottom: 20px;">
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <div class="payment-icon dana"><i class="fab fa-cc-paypal"></i></div>
+                            <div>Dana</div>
+                        </div>
+                        <div class="payment-method">
+                            <div class="payment-icon ovo"><i class="fas fa-mobile-alt"></i></div>
+                            <div>OVO</div>
+                        </div>
+                        <div class="payment-method">
+                            <div class="payment-icon gopay"><i class="fas fa-wallet"></i></div>
+                            <div>GoPay</div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <h3>Nomor Dana:</h3>
+                        <p>085783988243</p>
+                    </div>
+                </div>
+
+                <!-- QR CODE SECTION -->
+                <div class="qr-section">
+                    <div class="qr-title">
+                        <i class="fas fa-qrcode"></i> QR Code Dana
+                    </div>
+                    
+                    <div class="profile-info">
+                        <div class="profile-name">INA JARONA</div>
+                        <div class="profile-number">0857****8243</div>
+                    </div>
+                    
+                    <div class="qr-code">
+                        <!-- QR Code menggunakan API dari goqr.me -->
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=DANA%3A085783988243" 
+                             alt="QR Code Dana" 
+                             onerror="this.src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=085783988243'">
+                    </div>
+                    
+                    <div class="qr-instruction">
+                        <p><strong>Cara Bayar:</strong></p>
+                        <p>1. Buka aplikasi Dana</p>
+                        <p>2. Tap "Bayar" lalu "Scan"</p>
+                        <p>3. Arahkan kamera ke QR code di atas</p>
+                        <p>4. Input nominal & konfirmasi</p>
+                    </div>
+                    
+                    <div class="qr-note">
+                        <i class="fas fa-info-circle"></i> QR Code langsung terhubung ke Dana 085783988243
+                    </div>
+                </div>
+                
+                <button class="btn btn-dana" onclick="copyDanaNumber()">
+                    <i class="fas fa-copy"></i> Salin Nomor Dana
+                </button>
+                
+                <a href="https://link.dana.id/085783988243" class="btn btn-success">
+                    <i class="fab fa-cc-paypal"></i> Bayar via Dana
+                </a>
+                
+                <a href="https://wa.me/6281539340186?text=Halo%20Ijtihad%2C%20saya%20sudah%20transfer%20mau%20konfirmasi%20pembayaran" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Konfirmasi Pembayaran
+                </a>
+            </div>
+        </div>
+        
+        <!-- PANEL KONTAK -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2><i class="fas fa-headset"></i> Customer Service</h2>
+            </div>
+            <div class="panel-body">
+                <div class="info-box">
+                    <h3><i class="fab fa-whatsapp"></i> WhatsApp Customer Service</h3>
+                    <div class="contact-info">
+                        <p>081539340186</p>
+                        <small>Fast Response 24/7</small>
+                    </div>
+                </div>
+                
+                <a href="https://wa.me/6281539340186?text=Halo%20Ijtihad%2C%20saya%20mau%20tanya%20tanya%20tentang%20layanan" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Chat Customer Service
+                </a>
+            </div>
+        </div>
+        
+        <!-- PANEL GARANSI -->
+        <div class="panel">
+            <div class="panel-header">
+                <h2><i class="fas fa-shield-alt"></i> Garansi & Keamanan</h2>
+            </div>
+            <div class="panel-body">
+                <div class="info-box">
+                    <h3><i class="fas fa-check-circle"></i> 100% Aman & Terpercaya</h3>
+                    <p>✅ Garansi 30 Hari<br>
+                       ✅ Proses Cepat & Aman<br>
+                       ✅ Customer Support 24/7<br>
+                       ✅ Pelayanan Profesional</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyDanaNumber() {
+            const danaNumber = "085783988243";
+            navigator.clipboard.writeText(danaNumber).then(() => {
+                alert('Nomor Dana 085783988243 berhasil disalin!');
+            }).catch(() => {
+                // Fallback untuk browser lama
+                const tempInput = document.createElement("input");
+                tempInput.value = danaNumber;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand("copy");
+                document.body.removeChild(tempInput);
+                alert('Nomor Dana 085783988243 berhasil disalin!');
+            });
+        }
+        
+        // Auto redirect ke WhatsApp untuk order
+        function orderService(service) {
+            const text = `Halo Ijtihad, saya mau order ${service}`;
+            window.open(`https://wa.me/6281539340186?text=${encodeURIComponent(text)}`, '_blank');
+        }
+        
+        // Memastikan QR code dimuat dengan benar
+        window.addEventListener('load', function() {
+            const qrImg = document.querySelector('.qr-code img');
+            qrImg.onerror = function() {
+                // Fallback jika QR code gagal dimuat
+                this.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=085783988243';
+            };
+        });
+    </script>
+</body>
+</html>
